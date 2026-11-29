@@ -22,7 +22,18 @@ int main()
 
         printf("\nYour BMI is: %.2f\n", bmi);
 
-        printf("Thank you for using BMI Calculator!");
+        if (bmi < 18.5)
+        {
+            printf("Category: Underweight");
+        }
+        else if (bmi < 25)
+        {
+            printf("Category: Normal");
+        }
+        else
+        {
+            printf("Category: Overweight");
+        }
     }
 
     return 0;
